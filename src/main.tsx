@@ -1,5 +1,6 @@
 import { Component, useEffect, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
+import '@fontsource-variable/gabarito';
 import './app.css';
 import { LANGS, type Key } from './i18n';
 import { Stage } from './scene/Stage';

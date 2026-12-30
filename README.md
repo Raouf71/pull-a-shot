@@ -24,4 +24,4 @@ Built with React, TypeScript, React Three Fiber and Vite.
 
 ## Licence
 
-[MIT](LICENSE) © 2026 [Raouf71](https://github.com/Raouf71). World map outline: [Natural Earth](https://www.naturalearthdata.com), public domain.
+[MIT](LICENSE) © 2026 [Raouf71](https://github.com/Raouf71). World map outline: [Natural Earth](https://www.naturalearthdata.com), public domain. Font: [Gabarito](https://github.com/naipefoundry/gabarito), [OFL 1.1](public/font-license.txt).

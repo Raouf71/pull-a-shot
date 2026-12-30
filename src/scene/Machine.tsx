@@ -10,7 +10,7 @@ type V3 = [number, number, number];
 const PATH = new THREE.CatmullRomCurve3(([[-2.85, 0.5, -0.3], [-2.85, 2.5, -0.3], [-2.85, 4.2, -0.3], [-2.5, 4.62, -0.25], [-1.7, 4.6, -0.2], [-0.8, 4.6, -0.2], [-0.2, 4.75, -0.2], [0.6, 4.75, -0.2], [1.35, 4.8, -0.15], [1.5, 4.95, 0.4], [1, 5, 0.9], [0.25, 4.9, 0.95], [0, 4.5, 0.95], [0, 3.2, 0.95]] as V3[]).map(a => new THREE.Vector3(...a)), false, 'catmullrom', 0.4);
 const BEADS = 80, cold = new THREE.Color('#2f9fd0'), hot = new THREE.Color('#e8472c'), pale = new THREE.Color('#c48a4a'), dark = new THREE.Color('#7a3d18');
 const FOAM = { arabica: 0.075, blend: 0.11, robusta: 0.15 };
-const FONT = 'Gabarito, sans-serif';
+const FONT = '"Gabarito Variable", sans-serif';
 
 function canvasTexture(w: number, h: number) {
   const c = document.createElement('canvas'); c.width = w; c.height = h;
